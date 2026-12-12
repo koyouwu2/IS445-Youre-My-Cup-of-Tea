@@ -3,8 +3,14 @@
 IS 445 Final Project — Part 2: Visualization for Experts & Part 3.1: Visualization for the General Public  
 University of Illinois Urbana-Champaign | Fall 2026
 
-**Live application:** [You're My Cup of Tea](https://is445-final.streamlit.app/)  
-**Application repository:** [is445-Final](https://github.com/koyouwu2/is445-Final)
+**Live application:** [You're My Cup of Tea](https://youre-my-cup-of-tea.streamlit.app/)  
+**Application repository:** [IS445-Youre-My-Cup-of-Tea](https://github.com/koyouwu2/IS445-Youre-My-Cup-of-Tea)
+
+## Contributors
+
+- Wonyoung Kim (wk15) — Part 2 expert dashboard integration, side-by-side comparison heatmaps, and interactive comparison features.
+- Manpreet Dhillon (mdhil2) — Interactive tea ranking and preference matching method.
+- Koyou Wu (koyouwu2) — Interactive Flavor Atlas, original audio narration, website design, data storytelling, and application integration.
 
 ## Project Overview
 
@@ -51,8 +57,8 @@ Git is needed only if cloning the repository from the command line. An internet 
 1. Clone or download the application repository.
 
    ```bash
-   git clone https://github.com/koyouwu2/is445-Final.git
-   cd is445-Final
+   git clone https://github.com/koyouwu2/IS445-Youre-My-Cup-of-Tea.git
+   cd IS445-Youre-My-Cup-of-Tea
    ```
 
    Alternatively, download the repository as a ZIP file, extract it, and open a terminal in the folder containing `app.py` and `requirements.txt`.
@@ -96,7 +102,7 @@ Git is needed only if cloning the repository from the command line. An internet 
 Keep the original file names and directory structure when reproducing the application.
 
 ```text
-is445-Final/
+IS445-Youre-My-Cup-of-Tea/
 ├── app.py
 ├── Part2_Chinese_Tea_Explorer.html
 ├── chinese-tea-dataset.json
@@ -156,8 +162,3 @@ The dataset represents one tea catalog rather than all Chinese teas. Flavor desc
 
 All visualizations use Vega-Lite directly or through Altair. ChatGPT assisted with code development, debugging, and application integration. See `AI_DISCLOSURE.md`, `INTEGRATION_NOTES.md`, and the original Part 2 notebook for further documentation.
 
-## Contributors
-
-- Wonyoung Kim (wk15) — Part 2 expert dashboard integration, side-by-side comparison heatmaps, and interactive comparison features.
-- Manpreet Dhillon (mdhil2) — Interactive tea ranking and preference matching method.
-- Koyou Wu (koyouwu2) — Interactive Flavor Atlas, original audio narration, website design, data storytelling, and application integration.
